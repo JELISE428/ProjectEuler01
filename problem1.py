@@ -8,3 +8,4 @@ for i in range(1, target_num, 1):
         sum+=i  
 
 print(sum)
+#02/24/2026
